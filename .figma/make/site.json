@@ -1,0 +1,10 @@
+{
+  "description": "Manage affiliate products, compare prices, explore sales opportunities, and create marketing content with a dashboard built for smarter commerce decisions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
