@@ -13,7 +13,7 @@ export default defineConfig(async (env: ConfigEnv): Promise<UserConfig> => {
       include: ["tests/**/*.test.{ts,tsx}", "src/**/*.test.{ts,tsx}"],
       coverage: {
         provider: "v8",
-        reporter: ["text"],
+        reporter: ["text", "json-summary"],
         include: ["src/lib/commerce.ts", "src/App.tsx"],
         exclude: ["src/**/*.d.ts", "src/main.tsx", "**/*.test.*", "**/__tests__/**"],
         thresholds: {"statements": 42, "branches": 35, "functions": 25, "lines": 56},
