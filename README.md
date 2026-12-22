@@ -21,6 +21,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-56%25-yellow)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Miguel Commerce AI 是一套葡萄牙语（pt-BR）本地优先商业运营工作台：13 个功能页（仪表盘、商品目录、机会雷达、比价器、本地 AI 内容工作台、联盟链接、内容工作室、营销计划、自动化核查、Analytics、报表导出与设置）。数据存浏览器 localStorage，无账号、无后端、未连接任何电商/AI/支付服务；Recharts 可切换指标趋势图，支持 CSV/JSON 导出与 Next.js 项目 ZIP 下载。React 19 + Vite 8 + Tailwind CSS 4 + Recharts。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
