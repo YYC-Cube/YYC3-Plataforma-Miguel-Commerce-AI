@@ -1,10 +1,15 @@
 {
-  "description": "Manage affiliate products, compare prices, explore sales opportunities, and create marketing content with a dashboard built for smarter commerce decisions.",
+  "description": "管理联盟商品、比较价格、探索销售机会并生成营销内容。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "Miguel Commerce AI · YYC³ 联盟营销平台",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
