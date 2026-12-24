@@ -3,7 +3,18 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "keywords": ["yyc3-plataforma-miguel-commerce-ai", "ai", "ai-family", "chatbot", "commerce", "coverage-gated", "ecommerce", "typescript", "yanyucloudcube", "yyc3"],
+  "keywords": [
+    "yyc3-plataforma-miguel-commerce-ai",
+    "ai",
+    "ai-family",
+    "chatbot",
+    "commerce",
+    "coverage-gated",
+    "ecommerce",
+    "typescript",
+    "yanyucloudcube",
+    "yyc3"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -14,12 +25,13 @@
     "coverage:badge": "node scripts/update-coverage-badge.mjs"
   },
   "dependencies": {
+    "@yyc3/i18n-core": "3.6.1",
     "lucide-react": "^0.468.0",
     "next": "^16.1.0",
-    "recharts": "^3.7.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-is": "^19.1.0"
+    "react-is": "^19.1.0",
+    "recharts": "^3.7.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
