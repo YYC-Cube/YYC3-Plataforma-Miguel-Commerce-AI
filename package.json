@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@yyc3/i18n-core": "3.6.1",
-    "lucide-react": "^0.468.0",
+    "lucide-react": "^1.96.0",
     "next": "^16.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
